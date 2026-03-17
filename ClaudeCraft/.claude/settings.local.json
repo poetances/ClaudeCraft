@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gem install:*)",
+      "Bash(/usr/local/bin/pod:*)",
+      "Bash(/opt/homebrew/bin/pod --version)",
+      "Bash(ruby:*)",
+      "Bash(brew --prefix:*)",
+      "Bash(xcodeproj list:*)",
+      "Bash(/opt/homebrew/bin/ruby -e:*)",
+      "Bash(gem list:*)",
+      "Bash(sudo gem install:*)",
+      "Bash(export PATH=\"$HOME/.gem/ruby/2.6.0/bin:$PATH\":*)",
+      "Bash(git push)",
+      "Bash(git remote set-url origin https://github.com/poetances/ClaudeCraft.git)",
+      "Bash(git push:*)"
+    ]
+  }
+}

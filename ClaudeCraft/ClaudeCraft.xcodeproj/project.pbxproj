@@ -1,0 +1,731 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A3C7A5C78840AAA01828AD58 /* MineViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF710D85D0C076271C82800A /* MineViewModel.swift */; };
+		A62977E02F56B9940080D4E2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A62977D72F56B9940080D4E2 /* Assets.xcassets */; };
+		A62977E22F56B9940080D4E2 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A62977DA2F56B9940080D4E2 /* LaunchScreen.storyboard */; };
+		A62977E32F56B9940080D4E2 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A62977DC2F56B9940080D4E2 /* Main.storyboard */; };
+		A62977E42F56B9940080D4E2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A62977D62F56B9940080D4E2 /* AppDelegate.swift */; };
+		A62977E52F56B9940080D4E2 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A62977DD2F56B9940080D4E2 /* SceneDelegate.swift */; };
+		A63C29322F67D20800009FEA /* BaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C290F2F67D20800009FEA /* BaseView.swift */; };
+		A63C29332F67D20800009FEA /* BaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29102F67D20800009FEA /* BaseViewController.swift */; };
+		A63C29342F67D20800009FEA /* APIRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C292A2F67D20800009FEA /* APIRouter.swift */; };
+		A63C29352F67D20800009FEA /* APIResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29292F67D20800009FEA /* APIResponse.swift */; };
+		A63C29362F67D20800009FEA /* MainCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C291F2F67D20800009FEA /* MainCoordinator.swift */; };
+		A63C29372F67D20800009FEA /* UserDefaultsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C292F2F67D20800009FEA /* UserDefaultsManager.swift */; };
+		A63C29382F67D20800009FEA /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C291D2F67D20800009FEA /* MainViewController.swift */; };
+		A63C29392F67D20800009FEA /* String+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29132F67D20800009FEA /* String+Extensions.swift */; };
+		A63C293A2F67D20800009FEA /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C292D2F67D20800009FEA /* AppCoordinator.swift */; };
+		A63C293B2F67D20800009FEA /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29212F67D20800009FEA /* MainView.swift */; };
+		A63C293C2F67D20800009FEA /* ViewType.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C291A2F67D20800009FEA /* ViewType.swift */; };
+		A63C293D2F67D20800009FEA /* Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29182F67D20800009FEA /* Coordinator.swift */; };
+		A63C293E2F67D20800009FEA /* EmptyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C290A2F67D20800009FEA /* EmptyView.swift */; };
+		A63C293F2F67D20800009FEA /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29082F67D20800009FEA /* AppConfig.swift */; };
+		A63C29402F67D20800009FEA /* ViewModelType.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29192F67D20800009FEA /* ViewModelType.swift */; };
+		A63C29412F67D20800009FEA /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C290B2F67D20800009FEA /* LoadingView.swift */; };
+		A63C29422F67D20800009FEA /* BaseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C290E2F67D20800009FEA /* BaseModel.swift */; };
+		A63C29432F67D20800009FEA /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C292B2F67D20800009FEA /* NetworkService.swift */; };
+		A63C29452F67D20800009FEA /* UIView+Layout.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29162F67D20800009FEA /* UIView+Layout.swift */; };
+		A63C29462F67D20800009FEA /* ToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C290C2F67D20800009FEA /* ToastView.swift */; };
+		A63C29472F67D20800009FEA /* UIFont+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29152F67D20800009FEA /* UIFont+Theme.swift */; };
+		A63C29482F67D20800009FEA /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29232F67D20800009FEA /* MainViewModel.swift */; };
+		A63C29492F67D20800009FEA /* UIColor+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63C29142F67D20800009FEA /* UIColor+Theme.swift */; };
+		B5FB94464B12B23372FF93EC /* Pods_ClaudeCraft.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 50AA3DFB456E7ECF1E02FF71 /* Pods_ClaudeCraft.framework */; };
+		BOTTOMTB0012F67D20800009FEA /* BottomToolBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = BOTTOMTB0022F67D20800009FEA /* BottomToolBar.swift */; };
+		CARTVIEW0012F67D20800009FEA /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CARTVIEW0022F67D20800009FEA /* CartView.swift */; };
+		D3E50C1C6E7B6530620141D3 /* MineCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72F335306D3AFE2657222C5D /* MineCoordinator.swift */; };
+		FDB1BEA7538B343B4EEFD894 /* MineViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85F4F6301AE23AD0835B08B /* MineViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		305B2823E25B06E8CAD4C762 /* Pods-ClaudeCraft.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ClaudeCraft.release.xcconfig"; path = "Target Support Files/Pods-ClaudeCraft/Pods-ClaudeCraft.release.xcconfig"; sourceTree = "<group>"; };
+		50AA3DFB456E7ECF1E02FF71 /* Pods_ClaudeCraft.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ClaudeCraft.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B92B12791DB6F7CDCD27D42 /* Pods-ClaudeCraft.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ClaudeCraft.debug.xcconfig"; path = "Target Support Files/Pods-ClaudeCraft/Pods-ClaudeCraft.debug.xcconfig"; sourceTree = "<group>"; };
+		72F335306D3AFE2657222C5D /* MineCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MineCoordinator.swift; sourceTree = "<group>"; };
+		A629779E2F56B8030080D4E2 /* ClaudeCraft.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClaudeCraft.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A62977D62F56B9940080D4E2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A62977D72F56B9940080D4E2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A62977D82F56B9940080D4E2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A62977D92F56B9940080D4E2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A62977DB2F56B9940080D4E2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		A62977DD2F56B9940080D4E2 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A63C29082F67D20800009FEA /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		A63C290A2F67D20800009FEA /* EmptyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyView.swift; sourceTree = "<group>"; };
+		A63C290B2F67D20800009FEA /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		A63C290C2F67D20800009FEA /* ToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastView.swift; sourceTree = "<group>"; };
+		A63C290E2F67D20800009FEA /* BaseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseModel.swift; sourceTree = "<group>"; };
+		A63C290F2F67D20800009FEA /* BaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseView.swift; sourceTree = "<group>"; };
+		A63C29102F67D20800009FEA /* BaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewController.swift; sourceTree = "<group>"; };
+		A63C29132F67D20800009FEA /* String+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extensions.swift"; sourceTree = "<group>"; };
+		A63C29142F67D20800009FEA /* UIColor+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Theme.swift"; sourceTree = "<group>"; };
+		A63C29152F67D20800009FEA /* UIFont+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIFont+Theme.swift"; sourceTree = "<group>"; };
+		A63C29162F67D20800009FEA /* UIView+Layout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Layout.swift"; sourceTree = "<group>"; };
+		A63C29182F67D20800009FEA /* Coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinator.swift; sourceTree = "<group>"; };
+		A63C29192F67D20800009FEA /* ViewModelType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModelType.swift; sourceTree = "<group>"; };
+		A63C291A2F67D20800009FEA /* ViewType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewType.swift; sourceTree = "<group>"; };
+		A63C291D2F67D20800009FEA /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		A63C291F2F67D20800009FEA /* MainCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainCoordinator.swift; sourceTree = "<group>"; };
+		A63C29212F67D20800009FEA /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		A63C29232F67D20800009FEA /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+		A63C29292F67D20800009FEA /* APIResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIResponse.swift; sourceTree = "<group>"; };
+		A63C292A2F67D20800009FEA /* APIRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIRouter.swift; sourceTree = "<group>"; };
+		A63C292B2F67D20800009FEA /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		A63C292D2F67D20800009FEA /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		A63C292F2F67D20800009FEA /* UserDefaultsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsManager.swift; sourceTree = "<group>"; };
+		BF710D85D0C076271C82800A /* MineViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MineViewModel.swift; sourceTree = "<group>"; };
+		BOTTOMTB0022F67D20800009FEA /* BottomToolBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomToolBar.swift; sourceTree = "<group>"; };
+		CARTVIEW0022F67D20800009FEA /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		D85F4F6301AE23AD0835B08B /* MineViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MineViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A629779B2F56B8030080D4E2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5FB94464B12B23372FF93EC /* Pods_ClaudeCraft.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6012D54ABF1F7ACAB37A5363 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				6B92B12791DB6F7CDCD27D42 /* Pods-ClaudeCraft.debug.xcconfig */,
+				305B2823E25B06E8CAD4C762 /* Pods-ClaudeCraft.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		A62977952F56B8030080D4E2 = {
+			isa = PBXGroup;
+			children = (
+				A62977DF2F56B9940080D4E2 /* ClaudeCraft */,
+				A629779F2F56B8030080D4E2 /* Products */,
+				6012D54ABF1F7ACAB37A5363 /* Pods */,
+				ACB45B737AE1CBD5098000FD /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		A629779F2F56B8030080D4E2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A629779E2F56B8030080D4E2 /* ClaudeCraft.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A62977DF2F56B9940080D4E2 /* ClaudeCraft */ = {
+			isa = PBXGroup;
+			children = (
+				A62977D62F56B9940080D4E2 /* AppDelegate.swift */,
+				A62977DA2F56B9940080D4E2 /* LaunchScreen.storyboard */,
+				A62977DC2F56B9940080D4E2 /* Main.storyboard */,
+				A62977DD2F56B9940080D4E2 /* SceneDelegate.swift */,
+				A63C29262F67D20800009FEA /* Modules */,
+				A63C29092F67D20800009FEA /* Application */,
+				A63C290D2F67D20800009FEA /* Components */,
+				A63C291C2F67D20800009FEA /* Core */,
+				A63C29312F67D20800009FEA /* Services */,
+				A63C29282F67D20800009FEA /* Resources */,
+			);
+			path = ClaudeCraft;
+			sourceTree = "<group>";
+		};
+		A63C29092F67D20800009FEA /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				A63C29082F67D20800009FEA /* AppConfig.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		A63C290D2F67D20800009FEA /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A63C290A2F67D20800009FEA /* EmptyView.swift */,
+				A63C290B2F67D20800009FEA /* LoadingView.swift */,
+				A63C290C2F67D20800009FEA /* ToastView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A63C29112F67D20800009FEA /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				A63C290E2F67D20800009FEA /* BaseModel.swift */,
+				A63C290F2F67D20800009FEA /* BaseView.swift */,
+				A63C29102F67D20800009FEA /* BaseViewController.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		A63C29172F67D20800009FEA /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				A63C29132F67D20800009FEA /* String+Extensions.swift */,
+				A63C29142F67D20800009FEA /* UIColor+Theme.swift */,
+				A63C29152F67D20800009FEA /* UIFont+Theme.swift */,
+				A63C29162F67D20800009FEA /* UIView+Layout.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		A63C291B2F67D20800009FEA /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				A63C29182F67D20800009FEA /* Coordinator.swift */,
+				A63C29192F67D20800009FEA /* ViewModelType.swift */,
+				A63C291A2F67D20800009FEA /* ViewType.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		A63C291C2F67D20800009FEA /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A63C29112F67D20800009FEA /* Base */,
+				A63C29172F67D20800009FEA /* Extension */,
+				A63C291B2F67D20800009FEA /* Protocol */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A63C291E2F67D20800009FEA /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				A63C291D2F67D20800009FEA /* MainViewController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		A63C29202F67D20800009FEA /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				A63C291F2F67D20800009FEA /* MainCoordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		A63C29222F67D20800009FEA /* View */ = {
+			isa = PBXGroup;
+			children = (
+				A63C29212F67D20800009FEA /* MainView.swift */,
+				CARTVIEW0022F67D20800009FEA /* CartView.swift */,
+				BOTTOMTB0022F67D20800009FEA /* BottomToolBar.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		A63C29242F67D20800009FEA /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				A63C29232F67D20800009FEA /* MainViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		A63C29252F67D20800009FEA /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				A63C291E2F67D20800009FEA /* Controller */,
+				A63C29202F67D20800009FEA /* Coordinator */,
+				A63C29222F67D20800009FEA /* View */,
+				A63C29242F67D20800009FEA /* ViewModel */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		A63C29262F67D20800009FEA /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				A63C29252F67D20800009FEA /* Main */,
+				A6DD9E9C2F69584D00400ECC /* Mine */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		A63C29282F67D20800009FEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A62977D72F56B9940080D4E2 /* Assets.xcassets */,
+				A62977D82F56B9940080D4E2 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A63C292C2F67D20800009FEA /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				A63C29292F67D20800009FEA /* APIResponse.swift */,
+				A63C292A2F67D20800009FEA /* APIRouter.swift */,
+				A63C292B2F67D20800009FEA /* NetworkService.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		A63C292E2F67D20800009FEA /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				A63C292D2F67D20800009FEA /* AppCoordinator.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		A63C29302F67D20800009FEA /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				A63C292F2F67D20800009FEA /* UserDefaultsManager.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		A63C29312F67D20800009FEA /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A63C292C2F67D20800009FEA /* Network */,
+				A63C292E2F67D20800009FEA /* Router */,
+				A63C29302F67D20800009FEA /* Storage */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A6DD9E992F69584D00400ECC /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				D85F4F6301AE23AD0835B08B /* MineViewController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		A6DD9E9A2F69584D00400ECC /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				72F335306D3AFE2657222C5D /* MineCoordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		A6DD9E9B2F69584D00400ECC /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				BF710D85D0C076271C82800A /* MineViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		A6DD9E9C2F69584D00400ECC /* Mine */ = {
+			isa = PBXGroup;
+			children = (
+				A6DD9E992F69584D00400ECC /* Controller */,
+				A6DD9E9A2F69584D00400ECC /* Coordinator */,
+				A6DD9E9B2F69584D00400ECC /* ViewModel */,
+			);
+			path = Mine;
+			sourceTree = "<group>";
+		};
+		ACB45B737AE1CBD5098000FD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				50AA3DFB456E7ECF1E02FF71 /* Pods_ClaudeCraft.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A629779D2F56B8030080D4E2 /* ClaudeCraft */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A62977B12F56B8050080D4E2 /* Build configuration list for PBXNativeTarget "ClaudeCraft" */;
+			buildPhases = (
+				80C978DA2F44AE3FEDFC3A50 /* [CP] Check Pods Manifest.lock */,
+				A629779A2F56B8030080D4E2 /* Sources */,
+				A629779B2F56B8030080D4E2 /* Frameworks */,
+				A629779C2F56B8030080D4E2 /* Resources */,
+				C8505F97F7340D0658F63626 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClaudeCraft;
+			productName = ClaudeCraft;
+			productReference = A629779E2F56B8030080D4E2 /* ClaudeCraft.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A62977962F56B8030080D4E2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					A629779D2F56B8030080D4E2 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = A62977992F56B8030080D4E2 /* Build configuration list for PBXProject "ClaudeCraft" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A62977952F56B8030080D4E2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A629779F2F56B8030080D4E2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A629779D2F56B8030080D4E2 /* ClaudeCraft */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A629779C2F56B8030080D4E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A62977E02F56B9940080D4E2 /* Assets.xcassets in Resources */,
+				A62977E22F56B9940080D4E2 /* LaunchScreen.storyboard in Resources */,
+				A62977E32F56B9940080D4E2 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		80C978DA2F44AE3FEDFC3A50 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ClaudeCraft-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C8505F97F7340D0658F63626 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ClaudeCraft/Pods-ClaudeCraft-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ClaudeCraft/Pods-ClaudeCraft-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ClaudeCraft/Pods-ClaudeCraft-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A629779A2F56B8030080D4E2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A62977E42F56B9940080D4E2 /* AppDelegate.swift in Sources */,
+				A62977E52F56B9940080D4E2 /* SceneDelegate.swift in Sources */,
+				A63C29322F67D20800009FEA /* BaseView.swift in Sources */,
+				A63C29332F67D20800009FEA /* BaseViewController.swift in Sources */,
+				A63C29342F67D20800009FEA /* APIRouter.swift in Sources */,
+				A63C29352F67D20800009FEA /* APIResponse.swift in Sources */,
+				A63C29362F67D20800009FEA /* MainCoordinator.swift in Sources */,
+				A63C29372F67D20800009FEA /* UserDefaultsManager.swift in Sources */,
+				A63C29382F67D20800009FEA /* MainViewController.swift in Sources */,
+				A63C29392F67D20800009FEA /* String+Extensions.swift in Sources */,
+				A63C293A2F67D20800009FEA /* AppCoordinator.swift in Sources */,
+				A63C293B2F67D20800009FEA /* MainView.swift in Sources */,
+				A63C293C2F67D20800009FEA /* ViewType.swift in Sources */,
+				A63C293D2F67D20800009FEA /* Coordinator.swift in Sources */,
+				A63C293E2F67D20800009FEA /* EmptyView.swift in Sources */,
+				A63C293F2F67D20800009FEA /* AppConfig.swift in Sources */,
+				A63C29402F67D20800009FEA /* ViewModelType.swift in Sources */,
+				A63C29412F67D20800009FEA /* LoadingView.swift in Sources */,
+				A63C29422F67D20800009FEA /* BaseModel.swift in Sources */,
+				A63C29432F67D20800009FEA /* NetworkService.swift in Sources */,
+				A63C29452F67D20800009FEA /* UIView+Layout.swift in Sources */,
+				A63C29462F67D20800009FEA /* ToastView.swift in Sources */,
+				A63C29472F67D20800009FEA /* UIFont+Theme.swift in Sources */,
+				A63C29482F67D20800009FEA /* MainViewModel.swift in Sources */,
+				A63C29492F67D20800009FEA /* UIColor+Theme.swift in Sources */,
+				CARTVIEW0012F67D20800009FEA /* CartView.swift in Sources */,
+				BOTTOMTB0012F67D20800009FEA /* BottomToolBar.swift in Sources */,
+				FDB1BEA7538B343B4EEFD894 /* MineViewController.swift in Sources */,
+				A3C7A5C78840AAA01828AD58 /* MineViewModel.swift in Sources */,
+				D3E50C1C6E7B6530620141D3 /* MineCoordinator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		A62977DA2F56B9940080D4E2 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A62977D92F56B9940080D4E2 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		A62977DC2F56B9940080D4E2 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A62977DB2F56B9940080D4E2 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		A62977B22F56B8050080D4E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6B92B12791DB6F7CDCD27D42 /* Pods-ClaudeCraft.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TQA3G2DZ62;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeCraft/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lenovo.slab.ClaudeCraft;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A62977B32F56B8050080D4E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 305B2823E25B06E8CAD4C762 /* Pods-ClaudeCraft.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TQA3G2DZ62;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeCraft/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lenovo.slab.ClaudeCraft;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A62977B42F56B8050080D4E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = TQA3G2DZ62;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A62977B52F56B8050080D4E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = TQA3G2DZ62;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A62977992F56B8030080D4E2 /* Build configuration list for PBXProject "ClaudeCraft" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A62977B42F56B8050080D4E2 /* Debug */,
+				A62977B52F56B8050080D4E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A62977B12F56B8050080D4E2 /* Build configuration list for PBXNativeTarget "ClaudeCraft" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A62977B22F56B8050080D4E2 /* Debug */,
+				A62977B32F56B8050080D4E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A62977962F56B8030080D4E2 /* Project object */;
+}
